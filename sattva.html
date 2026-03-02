@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sattva Milk | Farm to Families</title>
+    <link rel="stylesheet" href="sattva.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+    <img src="logo.png" alt="Sattva Milk Logo">
+    <span>Sattva Milk</span>
+</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#why">Why Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Farm to Families</h1>
+        <p>Pure • Fresh • Natural Dairy Products</p>
+        <button onclick="scrollToContact()">Order Now</button>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Sattva Milk</h2>
+        <p>
+            Sattva Milk is a new dairy startup committed to delivering fresh, pure,
+            and hygienic milk products directly from farms to families.
+            We believe in quality, transparency, and healthy living.
+        </p>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section light">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+    <img src="images/Milk.jpg" alt="Fresh Milk">
+    <h3>Fresh Milk</h3>
+    <p>Daily fresh milk sourced from healthy cows and buffaloes.</p>
+</div>
+            <div class="product-card">
+    <img src="images/paneer.jpg" alt="Paneer">
+    <h3>Paneer</h3>
+    <p>Soft, fresh paneer made with pure milk.</p>
+</div>
+
+<div class="product-card">
+    <img src="images/curd.jpg" alt="Ghee">
+    <h3>Curd</h3>
+    <p>Traditional curd with rich aroma and natural taste.</p>
+</div>
+<div class="product-card">
+    <img src="images/ghee.jpg" alt="Ghee">
+    <h3>Ghee</h3>
+    <p>Traditional curd with rich aroma and natural taste.</p>
+</div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why" class="section">
+        <h2>Why Choose Sattva Milk?</h2>
+        <ul class="why-list">
+            <li>✔ 100% Pure & Fresh</li>
+            <li>✔ No Preservatives</li>
+            <li>✔ Farm Direct Supply</li>
+            <li>✔ Affordable Prices</li>
+            <li>✔ Hygienic Processing</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section light">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="formMsg"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sattva Milk | Farm to Families</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
